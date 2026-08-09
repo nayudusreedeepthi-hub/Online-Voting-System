@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Voting System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🗳️ Online Voting System</h1>
+        <p>College Student Election</p>
+    </header>
+
+
+    <!-- Voting Section -->
+    <section class="container">
+
+        <h2>Cast Your Vote</h2>
+
+        <input type="text" id="voterName" placeholder="Enter your name">
+
+        <input type="text" id="voterId" placeholder="Enter your Student ID">
+
+
+        <h3>Select Your Candidate</h3>
+
+
+        <div class="candidates">
+
+            <div class="candidate">
+                <h3>👩‍🎓 Candidate 1</h3>
+                <p>Priya</p>
+
+                <button onclick="selectCandidate('Priya')">
+                    Vote
+                </button>
+            </div>
+
+
+            <div class="candidate">
+                <h3>👨‍🎓 Candidate 2</h3>
+                <p>Rahul</p>
+
+                <button onclick="selectCandidate('Rahul')">
+                    Vote
+                </button>
+            </div>
+
+
+            <div class="candidate">
+                <h3>👩‍🎓 Candidate 3</h3>
+                <p>Anjali</p>
+
+                <button onclick="selectCandidate('Anjali')">
+                    Vote
+                </button>
+            </div>
+
+        </div>
+
+
+        <p id="selectedCandidate">
+            No candidate selected
+        </p>
+
+
+        <button class="submit-btn" onclick="submitVote()">
+
+            🗳️ Submit Vote
+
+        </button>
+
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <!-- Results -->
+    <section class="container">
+
+        <h2>📊 Election Results</h2>
+
+        <div class="result">
+
+            <p>
+                Priya:
+                <span id="priyaVotes">0</span>
+                votes
+            </p>
+
+            <div class="bar">
+                <div id="priyaBar"></div>
+            </div>
+
+        </div>
+
+
+        <div class="result">
+
+            <p>
+                Rahul:
+                <span id="rahulVotes">0</span>
+                votes
+            </p>
+
+            <div class="bar">
+                <div id="rahulBar"></div>
+            </div>
+
+        </div>
+
+
+        <div class="result">
+
+            <p>
+                Anjali:
+                <span id="anjaliVotes">0</span>
+                votes
+            </p>
+
+            <div class="bar">
+                <div id="anjaliBar"></div>
+            </div>
+
+        </div>
+
+
+        <button class="reset-btn" onclick="resetElection()">
+
+            Reset Election
+
+        </button>
+
+    </section>
+
+
+    <footer>
+        <p>
+            © 2026 Online Voting System
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
